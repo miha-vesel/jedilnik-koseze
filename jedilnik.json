@@ -1,24 +1,24 @@
 {
   "malica": {
-    "Ponedeljek": "mlečni pirin zdrob kakavov posip, banana (1, 7, 12)",
-    "Torek": "kruh s semeni, domač liptaver namaz, čaj (1, 7)",
-    "Sreda": "sezamova bombeta, piščančje prsi, kisle kumarice, čaj, ŠS ZELENJAVA (1, 6, 11)",
-    "Četrtek": "polnozrnati burek z jabolki, navadni jogurt (1, 3, 7)",
-    "Petek": "parkelj, kakav, suhi krhlji-jabolka, suhe slive (1, 7, 12)"
+    "Ponedeljek": "polnozrnat kruh, ribji namaz s čičeriko, rukola ,čaj, sadje (1, 4, 7, 10)",
+    "Torek": "črna bombeta, trdo kuhana jajca, sveža paprika , čaj z limono (1, 3, 7)",
+    "Sreda": "sirov polžek, čaj, ŠS SADJE (1, 7)",
+    "Četrtek": "koruzni kruh, maslo, med, mleko (1, 7)",
+    "Petek": "pisani kruh, mesno-zelenjavni namaz, čaj, sadje (1, 3, 7, 10)"
   },
   "kosilo": {
-    "Ponedeljek": "korenčkova juha, govedina stroganov, rizi bizi, zeljna solata (1, 3, 7)",
-    "Torek": "paradižnikova juha, paniran oslič, krompirjeva solata (1, 7)",
-    "Sreda": "zelenjavna kremna juha z ajdovo kašo, testenine (svedri) carbonara, zelena solata s fižolom (3, 7)",
-    "Četrtek": "jota s kislim zeljem, pehtranova potica (1, 3, 7)",
-    "Petek": "čičerikina juha z zvezdicami, piščančji file v naravni omaki, kus-kus , rdeča pesa (1, 3, 7)"
+    "Ponedeljek": "kruhov cmok , goveji golaž, *bio kokosov zavitek (1, 3, 7)",
+    "Torek": "kostna juha z rezanci, dunajski zrezek, francoska solata (1, 3, 7, 9)",
+    "Sreda": "gobova juha, losos v smetanovi omaki, svaljki pirini, zelena solata s koruzo (1, 4, 7)",
+    "Četrtek": "pasulj s suhim mesom, jabolčni zavitek (1,7)",
+    "Petek": "grahova kremna juha, *bio goveji zrezek v naravni omaki , pražen krompir, zelje v solati (1, 7 ,9)"
   },
   "popoldne": {
-    "Ponedeljek": "*bio kakavo pekovsko pecivo , jabolko (1, 3, 7)",
-    "Torek": "čokoladni puding brez smetane (7)",
-    "Sreda": "banana",
-    "Četrtek": "*bio preste (1)",
-    "Petek": "*bio sadni mafin (1, 3, 7)"
+    "Ponedeljek": "*ekološki sadni jogurt kmetija FLIS (7)",
+    "Torek": "pisani kruh, topljen sir za mazanje (1, 7)",
+    "Sreda": "*bio keksi z ovsenimi kosmiči , ananas (1, 3, 7)",
+    "Četrtek": "slanik (1)",
+    "Petek": "*bio kifeljc z dodatkom korenja (1)"
   },
-  "weekLabel": "Teden 30. 11. 2026 – 04. 12. 2026"
+  "weekLabel": "Teden 07. 12. 2026 – 11. 12. 2026"
 }
