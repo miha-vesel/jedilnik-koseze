@@ -1,24 +1,24 @@
 {
   "malica": {
-    "Ponedeljek": "polnozrnat kruh, ribji namaz s čičeriko, rukola ,čaj, sadje (1, 4, 7, 10)",
-    "Torek": "črna bombeta, trdo kuhana jajca, sveža paprika , čaj z limono (1, 3, 7)",
-    "Sreda": "sirov polžek, čaj, ŠS SADJE (1, 7)",
-    "Četrtek": "koruzni kruh, maslo, med, mleko (1, 7)",
-    "Petek": "pisani kruh, mesno-zelenjavni namaz, čaj, sadje (1, 3, 7, 10)"
+    "Ponedeljek": "piščančja pašteta, črni kruh, paprika sveža, sadje (1, 7)",
+    "Torek": "koruzni kruh, topljeni sir, paradižnik, čaj (1, 7)",
+    "Sreda": "kraljeva štručka, probiotični sadni jogurt, ŠS SADJE (1, 7)",
+    "Četrtek": "ajdov kruh, sir Jošt, kislo zelje, čaj (1, 7)",
+    "Petek": "črna bombeta, zelenjavni polpet, zelena solata, ketchup, čaj, *eko korenje (1, 3, 6, 7)"
   },
   "kosilo": {
-    "Ponedeljek": "kruhov cmok , goveji golaž, *bio kokosov zavitek (1, 3, 7)",
-    "Torek": "kostna juha z rezanci, dunajski zrezek, francoska solata (1, 3, 7, 9)",
-    "Sreda": "gobova juha, losos v smetanovi omaki, svaljki pirini, zelena solata s koruzo (1, 4, 7)",
-    "Četrtek": "pasulj s suhim mesom, jabolčni zavitek (1,7)",
-    "Petek": "grahova kremna juha, *bio goveji zrezek v naravni omaki , pražen krompir, zelje v solati (1, 7 ,9)"
+    "Ponedeljek": "korenčkovo-zdrobova juha, bulgur, svinjski medaljoni v zeliščni omaki, zelena solata (1, 7, 9)",
+    "Torek": "bučna juha (z hokaido bučo), mesna lazanja, zelena solata (1, 3, 7, 9)",
+    "Sreda": "boranija s krompirjem in govejim mesom, domač rižev narastek (1,3, 7, 9)",
+    "Četrtek": "fižolova juha, špageti z bolonjsko omako, parmezan, mešana solata (1, 3, 7, 9)",
+    "Petek": "cvetačna kremna juha, rižota z zelenjavo in piščančjim mesom , mešana solata (1, 7)"
   },
   "popoldne": {
-    "Ponedeljek": "*ekološki sadni jogurt kmetija FLIS (7)",
-    "Torek": "pisani kruh, topljen sir za mazanje (1, 7)",
-    "Sreda": "*bio keksi z ovsenimi kosmiči , ananas (1, 3, 7)",
-    "Četrtek": "slanik (1)",
-    "Petek": "*bio kifeljc z dodatkom korenja (1)"
+    "Ponedeljek": "ržena žemlja, čokoladno mleko (1, 7)",
+    "Torek": "mlečni riž v lončku (1, 7)",
+    "Sreda": "*bio makovka , maslo (1, 7)",
+    "Četrtek": "sadno-zelenjavni krožnik, kos črnega kruha (1)",
+    "Petek": "*bio buhtelj z marmelado (1, 3, 7)"
   },
-  "weekLabel": "Teden 07. 12. 2026 – 11. 12. 2026"
+  "weekLabel": "Teden 14. 12. 2026 – 18. 12. 2026"
 }
